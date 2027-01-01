@@ -1,0 +1,4 @@
+rootProject.name = 'mantis-kotlin'
+if (file('../java/settings.gradle').exists() && !providers.gradleProperty('released').isPresent()) {
+    includeBuild('../java')
+}
